@@ -227,6 +227,9 @@ fi
 if command -v mkinitcpio >/dev/null 2>&1; then
     sudo_run mkinitcpio -P
 fi
+if command -v locale-gen >/dev/null 2>&1; then
+    sudo_run locale-gen
+fi
 sudo_run systemctl daemon-reload
 
 say "Private secrets"

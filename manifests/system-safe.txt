@@ -10,7 +10,10 @@ etc/sddm.conf.d/caelestia.conf
 etc/mkinitcpio.conf
 etc/pacman.conf
 etc/locale.conf
+etc/locale.gen
 etc/vconsole.conf
+etc/environment
+etc/shells
 etc/hostname
 etc/hosts
 etc/modprobe.d/vmware-fuse.conf

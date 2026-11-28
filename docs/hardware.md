@@ -1,6 +1,6 @@
 # Hardware snapshot
 
-Generated: 2026-11-28T23:50:37+01:00
+Generated: 2026-11-28T23:51:28+01:00
 
 ## System
 ```
@@ -168,7 +168,7 @@ nvme0n1
 ## Memory
 ```
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        12Gi       276Mi       309Mi        18Gi        18Gi
+Mem:            30Gi        11Gi       983Mi       313Mi        18Gi        18Gi
 Swap:             0B          0B          0B
 ```
 
@@ -179,8 +179,8 @@ Filesystem     Type      Size  Used Avail Use% Mounted on
 devtmpfs       devtmpfs  4,0M     0  4,0M   0% /dev
 tmpfs          tmpfs      16G   30M   16G   1% /dev/shm
 efivarfs       efivarfs  128K   56K   68K  46% /sys/firmware/efi/efivars
-tmpfs          tmpfs     6,1G  2,0M  6,1G   1% /run
-tmpfs          tmpfs      16G  158M   16G   2% /tmp
+tmpfs          tmpfs     6,1G  1,9M  6,1G   1% /run
+tmpfs          tmpfs      16G  172M   16G   2% /tmp
 none           tmpfs     1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
 /dev/nvme0n1p2 btrfs     1,4T  222G  1,2T  16% /home
 tmpfs          tmpfs     3,1G  1,3M  3,1G   1% /run/user/1000
