@@ -24,25 +24,25 @@
   url-prefix("about:tasks"),
   url-prefix("about:chat") {
   :root {
-    --caelestia-bg: #0b0f11 !important;
-  --caelestia-bg-low: #0f1417 !important;
-  --caelestia-bg-container: #151a1e !important;
-  --caelestia-bg-high: #1a2025 !important;
-  --caelestia-bg-highest: #1f272c !important;
-  --caelestia-fg: #dfe6ed !important;
-  --caelestia-fg-muted: #a4acb3 !important;
-  --caelestia-outline: #6f767c !important;
-  --caelestia-outline-variant: #41494e !important;
-  --caelestia-primary: #a5cce5 !important;
-  --caelestia-on-primary: #1c4459 !important;
-  --caelestia-primary-container: #30576d !important;
-  --caelestia-on-primary-container: #c6e8ff !important;
-  --caelestia-secondary: #b6c9d8 !important;
-  --caelestia-secondary-container: #2b3e49 !important;
-  --caelestia-on-secondary-container: #aec2d0 !important;
+    --caelestia-bg: #130d0a !important;
+  --caelestia-bg-low: #1a110e !important;
+  --caelestia-bg-container: #211713 !important;
+  --caelestia-bg-high: #281d18 !important;
+  --caelestia-bg-highest: #30231d !important;
+  --caelestia-fg: #f9e0d8 !important;
+  --caelestia-fg-muted: #bca79f !important;
+  --caelestia-outline: #84716a !important;
+  --caelestia-outline-variant: #54443e !important;
+  --caelestia-primary: #f8b89e !important;
+  --caelestia-on-primary: #603522 !important;
+  --caelestia-primary-container: #754732 !important;
+  --caelestia-on-primary-container: #ffdccf !important;
+  --caelestia-secondary: #e7beae !important;
+  --caelestia-secondary-container: #50352a !important;
+  --caelestia-on-secondary-container: #dfb7a7 !important;
   --caelestia-error: #fa746f !important;
   --caelestia-on-error: #490006 !important;
-    --caelestia-tertiary: #d9deff !important;
+    --caelestia-tertiary: #ffefd0 !important;
   }
 }
 

@@ -41,6 +41,20 @@ cd ~/Projects/System/diesel-setup
 `backup.sh` refreshes configs, package lists, Caelestia patches and hardware
 notes, then creates a commit. Push it with `git push`.
 
+A `systemd` user timer (`diesel-backup.timer`) runs the same thing with
+`--push` every day at 04:00 (with a 10 minute random delay, and `Persistent=true`
+so a missed run happens after the next boot). Check it with:
+
+```sh
+systemctl --user list-timers diesel-backup.timer
+journalctl --user -u diesel-backup.service
+```
+
+`backup.sh` refuses to commit when the staged diff contains something that
+looks like a private key or API token, and a failed unattended run sends a
+desktop notification.
+
+
 ## Structure
 
 ```text

@@ -28,15 +28,15 @@
   },
   "toggles": {
     "communication": {
-      "discord": {
+      "vesktop": {
         "enable": true,
         "match": [
           {
-            "class": "discord"
+            "class": "vesktop"
           }
         ],
         "command": [
-          "discord"
+          "vesktop"
         ],
         "move": true
       },

@@ -7,5 +7,6 @@ p11-kit-server.socket       enabled enabled
 pipewire-pulse.socket       enabled enabled
 pipewire.socket             enabled enabled
 agenda-notify.timer         enabled enabled
+diesel-backup.timer         enabled enabled
 
-8 unit files listed.
+9 unit files listed.

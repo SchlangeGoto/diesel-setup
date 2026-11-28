@@ -213,7 +213,7 @@ for unit in sddm.service NetworkManager.service bluetooth.service grub-btrfsd.se
     fi
 done
 if command -v systemctl >/dev/null 2>&1; then
-    for unit in appimagelauncherd.service agenda-notify.timer; do
+    for unit in appimagelauncherd.service agenda-notify.timer diesel-backup.timer; do
         if systemctl --user cat "$unit" >/dev/null 2>&1; then
             run systemctl --user enable --now "$unit"
         fi

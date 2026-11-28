@@ -27,7 +27,7 @@ from pathlib import Path
 CONFIG_FILE = Path.home() / ".wallpaper_renamer.json"
 DEFAULT_DIR = Path.home() / "Pictures" / "Wallpapers"
 
-DEFAULT_NVIDIA_MODEL = "meta/llama-3.2-11b-vision-instruct"
+DEFAULT_NVIDIA_MODEL = "nvidia/nemotron-3.5-super-vl-120b-a12b"
 DEFAULT_GOOGLE_MODEL = "gemini-2.5-flash"
 
 NVIDIA_API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
@@ -166,7 +166,7 @@ def get_best_prompt(model_name: str) -> str:
     name = model_name.lower()
     if "deepseek" in name:
         return PROMPTS["deepseek"]
-    if "llama" in name:
+    if "llama" in name or "nemotron" in name or "-vl" in name:
         return PROMPTS["llama"]
     return PROMPTS["default"]
 
@@ -244,7 +244,7 @@ def nvidia_generate_name(
                 "role": "user",
                 "content": [
                     # IMPORTANT:
-                    # Put the image BEFORE the text for Llama 3.2 Vision.
+                    # Put the image BEFORE the text for vision models.
                     {
                         "type": "image_url",
                         "image_url": {
@@ -259,8 +259,13 @@ def nvidia_generate_name(
             }
         ],
         "temperature": 0.0,
-        "max_tokens": 16,
+        "max_tokens": 64,
     }
+
+    # Nemotron reasoning models spend most of the token budget on
+    # reasoning_content unless thinking is disabled.
+    if "nemotron" in model.lower():
+        payload["reasoning_effort"] = "none"
 
     body = json.dumps(payload).encode("utf-8")
 
@@ -284,11 +289,8 @@ def nvidia_generate_name(
                     raise RuntimeError("NVIDIA response contained no choices")
 
                 content = (
-                    choices[0]
-                    .get("message", {})
-                    .get("content", "")
-                    .strip()
-                )
+                    (choices[0].get("message") or {}).get("content") or ""
+                ).strip()
 
                 name = sanitize_name(content)
 
@@ -304,6 +306,12 @@ def nvidia_generate_name(
                 if attempt < max_retries - 1:
                     time.sleep(2 ** (attempt + 1))
                     continue
+
+            if error.code in {404, 410}:
+                raise RuntimeError(
+                    f"NVIDIA HTTP {error.code} (model '{model}' is not available "
+                    "for your account; try another --model)"
+                ) from error
 
             raise RuntimeError(
                 f"NVIDIA HTTP {error.code}"

@@ -1,4 +1,5 @@
-bastet
+bambustudio-bin
+bambustudio-bin-debug
 caelestia-cli
 caelestia-firefox-theme
 caelestia-sddm-locklike-git
@@ -11,9 +12,9 @@ jetbrains-toolbox
 mcaselector
 ninvaders
 nsnake
-opencode-beta
 packettracer
 papirus-folders
+proton-drive-cli-bin
 pwvucontrol
 qtengine
 spicetify-cli

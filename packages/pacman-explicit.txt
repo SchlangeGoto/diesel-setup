@@ -118,6 +118,7 @@ smartmontools
 speedtest-cli
 starship
 sudo
+telegram-desktop
 tesseract
 tesseract-data-deu
 tesseract-data-eng
@@ -128,6 +129,7 @@ thunar-volman
 thunderbird
 timeshift
 tmux
+torbrowser-launcher
 trash-cli
 tree-sitter-cli
 ttf-jetbrains-mono-nerd

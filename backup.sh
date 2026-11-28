@@ -189,7 +189,29 @@ fi
 
 say "Git"
 cd "$REPO_DIR"
+
+# Refuse to commit anything that looks like a credential. This runs in the
+# unattended daily backup too, so a mis-scoped manifest path cannot leak a key
+# into the public repository before anyone notices.
+secret_scan() {
+    local pattern
+    pattern='BEGIN (RSA |EC |DSA |OPENSSH )?PRIVATE KEY'
+    pattern+='|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}'
+    pattern+='|gh[pousr]_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{20,}'
+    pattern+='|AIza[0-9A-Za-z_-]{30,}|xox[baprs]-[A-Za-z0-9-]{10,}'
+    pattern+='|AKIA[0-9A-Z]{16}|-----BEGIN PGP PRIVATE'" "'KEY'
+    local hits
+    hits="$(git diff --cached -U0 | grep -E '^\+[^+]' | grep -Ei "$pattern" | head -5 || true)"
+    if [[ -n "$hits" ]]; then
+        warn "aborting: staged changes look like they contain credentials"
+        printf '%s\n' "$hits" >&2
+        warn "nothing was committed; review with: git diff --cached"
+        exit 1
+    fi
+}
+
 git add -A
+secret_scan
 if git diff --cached --quiet; then
     echo "No changes."
 else

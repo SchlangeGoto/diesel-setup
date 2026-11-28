@@ -1,0 +1,17 @@
+[Unit]
+Description=Daily diesel-setup backup snapshot and push
+Documentation=file:///home/kraftstoff/Projects/System/diesel-setup/README.md
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Projects/System/diesel-setup
+ExecStart=%h/Projects/System/diesel-setup/backup.sh --push
+Environment=GIT_TERMINAL_PROMPT=0
+Environment=GCM_INTERACTIVE=never
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=20min
+# Tell the user when an unattended run fails (secret guard, push error, ...).
+ExecStopPost=/usr/bin/bash -c 'if [ "$SERVICE_RESULT" != success ]; then /usr/bin/notify-send -u critical "diesel-setup backup failed" "journalctl --user -u diesel-backup.service"; fi'

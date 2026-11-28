@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily diesel-setup backup at 04:00
+
+[Timer]
+OnCalendar=*-*-* 04:00:00
+RandomizedDelaySec=10min
+AccuracySec=1min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

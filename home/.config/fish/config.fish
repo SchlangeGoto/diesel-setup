@@ -1,3 +1,10 @@
+# opencode (curl install)
+fish_add_path ~/.opencode/bin
+
+# previously set in ~/.bash_profile / ~/.profile
+fish_add_path ~/.local/share/JetBrains/Toolbox/scripts
+fish_add_path ~/.spicetify
+
 if status is-interactive
     # Starship custom prompt
     command -v starship &> /dev/null && starship init fish | source
