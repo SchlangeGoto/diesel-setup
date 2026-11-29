@@ -6,8 +6,8 @@
 }
 #folderTree, #messengerBox {
   background-color: #130d0a !important;
-  color: #f9e0d8 !important;
+  color: #f8e1d7 !important;
 }
 .tab-background[selected="true"] {
-  background-color: #f8b89e !important;
+  background-color: #f7b89b !important;
 }

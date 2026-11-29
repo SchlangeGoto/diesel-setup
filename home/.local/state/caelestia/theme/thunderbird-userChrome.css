@@ -26,30 +26,30 @@
   --caelestia-bg-high: #281d18 !important;
   --caelestia-bg-highest: #30231d !important;
 
-  --caelestia-fg: #f9e0d8 !important;
-  --caelestia-fg-muted: #bca79f !important;
-  --caelestia-outline: #84716a !important;
-  --caelestia-outline-variant: #54443e !important;
+  --caelestia-fg: #f8e1d7 !important;
+  --caelestia-fg-muted: #bca79e !important;
+  --caelestia-outline: #84726a !important;
+  --caelestia-outline-variant: #54453e !important;
 
-  --caelestia-primary: #f8b89e !important;
-  --caelestia-on-primary: #603522 !important;
-  --caelestia-primary-container: #754732 !important;
-  --caelestia-on-primary-container: #ffdccf !important;
+  --caelestia-primary: #f7b89b !important;
+  --caelestia-on-primary: #5f3520 !important;
+  --caelestia-primary-container: #754730 !important;
+  --caelestia-on-primary-container: #ffdccd !important;
 
-  --caelestia-secondary: #e7beae !important;
-  --caelestia-on-secondary: #553a2e !important;
-  --caelestia-secondary-container: #50352a !important;
-  --caelestia-on-secondary-container: #dfb7a7 !important;
+  --caelestia-secondary: #e6beac !important;
+  --caelestia-on-secondary: #553a2d !important;
+  --caelestia-secondary-container: #503528 !important;
+  --caelestia-on-secondary-container: #deb7a5 !important;
 
-  --caelestia-tertiary: #ffefd0 !important;
-  --caelestia-on-tertiary: #6c5821 !important;
-  --caelestia-tertiary-container: #fde09b !important;
-  --caelestia-on-tertiary-container: #634f19 !important;
+  --caelestia-tertiary: #ffefcc !important;
+  --caelestia-on-tertiary: #6a5821 !important;
+  --caelestia-tertiary-container: #fae19b !important;
+  --caelestia-on-tertiary-container: #615019 !important;
 
-  --caelestia-error: #fa746f !important;
-  --caelestia-on-error: #490006 !important;
-  --caelestia-error-container: #871f21 !important;
-  --caelestia-on-error-container: #ff9993 !important;
+  --caelestia-error: #f97758 !important;
+  --caelestia-on-error: #450900 !important;
+  --caelestia-error-container: #85230a !important;
+  --caelestia-on-error-container: #ff9b82 !important;
 
   --caelestia-inverse-bg: #fff8f6 !important;
   --caelestia-inverse-fg: #5d534f !important;

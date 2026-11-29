@@ -57,12 +57,12 @@
 }
 
 .thunar .frame.standard-view .view *:selected {
-    color: #f8b89e;
+    color: #f7b89b;
 }
 
 .thunar .rubberband {
-    background-color: alpha(#f8b89e, 0.15);
-    border: 1px solid alpha(#f8b89e, 0.15);
+    background-color: alpha(#f7b89b, 0.15);
+    border: 1px solid alpha(#f7b89b, 0.15);
 }
 
 
@@ -82,12 +82,12 @@
 }
 
 .thunar header.top tabs .reorderable-page:hover {
-    background-color: alpha(#f8b89e, 0.08);
+    background-color: alpha(#f7b89b, 0.08);
 
 }
 .thunar header.top tabs .reorderable-page:checked {
-    color: #f8b89e;
-    background-color: alpha(#f8b89e, 0.15);
+    color: #f7b89b;
+    background-color: alpha(#f7b89b, 0.15);
 
 }
 
@@ -111,12 +111,12 @@
 }
 
 .thunar .sidebar .view:hover {
-    background: alpha(#f9e0d8, 0.1);
+    background: alpha(#f8e1d7, 0.1);
 }
 
 .thunar .sidebar .view:selected {
-    background: alpha(#f8b89e, 0.15);
-    color: #f8b89e;
+    background: alpha(#f7b89b, 0.15);
+    color: #f7b89b;
 }
 
 /* =============================================================================
@@ -132,8 +132,8 @@
 .thunar .location-button.toggle:checked,
 .thunar .path-bar-button.toggle:checked {
     padding: 8px 25px;
-    background: alpha(#f8b89e, 0.15);
-    color: #f8b89e;
+    background: alpha(#f7b89b, 0.15);
+    color: #f7b89b;
     box-shadow: none;
 }
 
@@ -142,8 +142,8 @@
 }
 
 .thunar .location-button.path-bar-button:not(:checked):hover {
-    background: alpha(#f8b89e, 0.08);
-    color: alpha(#f8b89e, 0.8);
+    background: alpha(#f7b89b, 0.08);
+    color: alpha(#f7b89b, 0.8);
 }
 
 .thunar .location-button.toggle+.location-button.toggle:checked {
@@ -160,7 +160,7 @@
    ============================================================================= */
 
 .thunar button.toggle:checked {
-    color: #f8b89e;
+    color: #f7b89b;
 }
 
 .thunar .image-button {
@@ -178,7 +178,7 @@
     border-radius: 15px;
     padding: 10px 10px;
     margin: 15px 5px 15px -10px;
-    color: #f9e0d8;
+    color: #f8e1d7;
 }
 
 

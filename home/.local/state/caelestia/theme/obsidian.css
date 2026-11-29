@@ -19,27 +19,27 @@ body.theme-light {
   --caelestia-bg-high: #281d18;
   --caelestia-bg-highest: #30231d;
 
-  --caelestia-fg: #f9e0d8;
-  --caelestia-fg-muted: #bca79f;
-  --caelestia-outline: #84716a;
-  --caelestia-outline-variant: #54443e;
+  --caelestia-fg: #f8e1d7;
+  --caelestia-fg-muted: #bca79e;
+  --caelestia-outline: #84726a;
+  --caelestia-outline-variant: #54453e;
 
-  --caelestia-primary: #f8b89e;
-  --caelestia-on-primary: #603522;
-  --caelestia-primary-container: #754732;
-  --caelestia-on-primary-container: #ffdccf;
+  --caelestia-primary: #f7b89b;
+  --caelestia-on-primary: #5f3520;
+  --caelestia-primary-container: #754730;
+  --caelestia-on-primary-container: #ffdccd;
 
-  --caelestia-secondary: #e7beae;
-  --caelestia-secondary-container: #50352a;
-  --caelestia-on-secondary-container: #dfb7a7;
+  --caelestia-secondary: #e6beac;
+  --caelestia-secondary-container: #503528;
+  --caelestia-on-secondary-container: #deb7a5;
 
-  --caelestia-tertiary: #ffefd0;
-  --caelestia-tertiary-container: #fde09b;
-  --caelestia-on-tertiary-container: #634f19;
+  --caelestia-tertiary: #ffefcc;
+  --caelestia-tertiary-container: #fae19b;
+  --caelestia-on-tertiary-container: #615019;
 
-  --caelestia-error: #fa746f;
-  --caelestia-error-container: #871f21;
-  --caelestia-on-error-container: #ff9993;
+  --caelestia-error: #f97758;
+  --caelestia-error-container: #85230a;
+  --caelestia-on-error-container: #ff9b82;
 
   --caelestia-shadow: #000000;
 
@@ -80,23 +80,23 @@ body.theme-light {
   --color-purple: var(--caelestia-primary);
   --color-pink: var(--caelestia-secondary);
 
-  --color-red-rgb: 250, 116, 111;
-  --color-orange-rgb: 231, 190, 174;
-  --color-yellow-rgb: 255, 239, 208;
-  --color-green-rgb: 255, 239, 208;
-  --color-cyan-rgb: 231, 190, 174;
-  --color-blue-rgb: 248, 184, 158;
-  --color-purple-rgb: 248, 184, 158;
-  --color-pink-rgb: 231, 190, 174;
+  --color-red-rgb: 249, 119, 88;
+  --color-orange-rgb: 230, 190, 172;
+  --color-yellow-rgb: 255, 239, 204;
+  --color-green-rgb: 255, 239, 204;
+  --color-cyan-rgb: 230, 190, 172;
+  --color-blue-rgb: 247, 184, 155;
+  --color-purple-rgb: 247, 184, 155;
+  --color-pink-rgb: 230, 190, 172;
 
   /* ---- Accent ----------------------------------------------------------- */
-  --accent-h: 17;
-  --accent-s: 87%;
-  --accent-l: 80%;
+  --accent-h: 19;
+  --accent-s: 85%;
+  --accent-l: 79%;
   --color-accent: var(--caelestia-primary);
   --color-accent-1: var(--caelestia-primary);
   --color-accent-2: var(--caelestia-secondary);
-  --color-accent-hsl: 17, 87%, 80%;
+  --color-accent-hsl: 19, 85%, 79%;
 
   --text-accent: var(--caelestia-primary);
   --text-accent-hover: var(--caelestia-secondary);
@@ -104,7 +104,7 @@ body.theme-light {
   --text-on-accent-inverted: var(--caelestia-on-primary);
   --interactive-accent: var(--caelestia-primary);
   --interactive-accent-hover: color-mix(in srgb, var(--caelestia-primary) 86%, var(--caelestia-fg));
-  --interactive-accent-rgb: 248, 184, 158;
+  --interactive-accent-rgb: 247, 184, 155;
 
   /* ---- Backgrounds ------------------------------------------------------ */
   --background-primary: var(--caelestia-bg);

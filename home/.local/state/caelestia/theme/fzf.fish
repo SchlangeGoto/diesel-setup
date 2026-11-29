@@ -1,6 +1,6 @@
 set -gx FZF_DEFAULT_OPTS "\
-  --color=fg:#f9e0d8,bg:#130d0a,hl:#f8b89e \
-  --color=fg+:#f9e0d8,bg+:#30231d,hl+:#e7beae \
-  --color=info:#ffefd0,prompt:#f8b89e,pointer:#e7beae \
-  --color=marker:#ffefd0,spinner:#e7beae,header:#bca79f \
-  --color=border:#84716a,gutter:#130d0a"
+  --color=fg:#f8e1d7,bg:#130d0a,hl:#f7b89b \
+  --color=fg+:#f8e1d7,bg+:#30231d,hl+:#e6beac \
+  --color=info:#ffefcc,prompt:#f7b89b,pointer:#e6beac \
+  --color=marker:#ffefcc,spinner:#e6beac,header:#bca79e \
+  --color=border:#84726a,gutter:#130d0a"
