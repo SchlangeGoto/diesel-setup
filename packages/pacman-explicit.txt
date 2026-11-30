@@ -136,6 +136,7 @@ ttf-jetbrains-mono-nerd
 tumbler
 udiskie
 unzip
+usbutils
 uwsm
 vulkan-radeon
 wireguard-tools

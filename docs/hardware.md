@@ -1,6 +1,6 @@
 # Hardware snapshot
 
-Generated: 2026-11-29T10:49:00+01:00
+Generated: 2026-11-30T08:24:03+01:00
 
 ## System
 ```
@@ -25,10 +25,10 @@ Socket(s):                               1
 Stepping:                                0
 Microcode version:                       0xb204037
 Frequency boost:                         enabled
-CPU(s) scaling MHz:                      72%
+CPU(s) scaling MHz:                      66%
 CPU max MHz:                             2000,0000
 CPU min MHz:                             605,2640
-BogoMIPS:                                3992,73
+BogoMIPS:                                3992,47
 Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d amd_lbr_pmc_freeze
 Virtualization:                          AMD-V
 L1d cache:                               576 KiB (12 instances)
@@ -150,7 +150,16 @@ Vulnerability Ghostwrite:                Not affected
 
 ## USB
 ```
-(lsusb not installed)
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 3277:0060 Shinetech USB2.0 FHD UVC WebCam
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 003 Device 002: ID 0489:e0f5 Foxconn / Hon Hai Wireless_Device
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 005 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 006 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 007 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 008 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 ```
 
 ## Disks
@@ -158,7 +167,7 @@ Vulnerability Ghostwrite:                Not affected
 NAME        FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 nvme0n1                                                                            
 ├─nvme0n1p1 vfat   FAT32 EFI   C212-76CB                                           
-├─nvme0n1p2 btrfs        ARCH  53034fdb-cae5-4b7d-bf13-cd367d2b0362    1,1T    16% /home
+├─nvme0n1p2 btrfs        ARCH  53034fdb-cae5-4b7d-bf13-cd367d2b0362    1,1T    17% /home
 │                                                                                  /
 ├─nvme0n1p3                                                                        
 ├─nvme0n1p4 ntfs               CC66EB1366EAFD58                                    
@@ -168,22 +177,22 @@ nvme0n1
 ## Memory
 ```
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        10Gi        14Gi       217Mi       5,4Gi        19Gi
+Mem:            30Gi       7,3Gi        16Gi       131Mi       7,2Gi        23Gi
 Swap:             0B          0B          0B
 ```
 
 ## Filesystems
 ```
 Filesystem     Type      Size  Used Avail Use% Mounted on
-/dev/nvme0n1p2 btrfs     1,4T  222G  1,2T  16% /
+/dev/nvme0n1p2 btrfs     1,4T  231G  1,2T  17% /
 devtmpfs       devtmpfs  4,0M     0  4,0M   0% /dev
-tmpfs          tmpfs      16G  968K   16G   1% /dev/shm
+tmpfs          tmpfs      16G   49M   16G   1% /dev/shm
 efivarfs       efivarfs  128K   56K   68K  46% /sys/firmware/efi/efivars
-tmpfs          tmpfs     6,1G  1,9M  6,1G   1% /run
-tmpfs          tmpfs      16G   81M   16G   1% /tmp
+tmpfs          tmpfs     6,1G  1,7M  6,1G   1% /run
 none           tmpfs     1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
-/dev/nvme0n1p2 btrfs     1,4T  222G  1,2T  16% /home
-tmpfs          tmpfs     3,1G  592K  3,1G   1% /run/user/1000
+tmpfs          tmpfs      16G  9,5M   16G   1% /tmp
+/dev/nvme0n1p2 btrfs     1,4T  231G  1,2T  17% /home
+tmpfs          tmpfs     3,1G  488K  3,1G   1% /run/user/1000
 ```
 
 ## EFI boot entries

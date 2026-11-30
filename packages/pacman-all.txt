@@ -1301,6 +1301,7 @@ udisks2 2.12.0-1
 unibilium 2.1.4-1
 unzip 6.0-23
 upower 1.91.5-1
+usbutils 020-1
 util-linux 2.42.4-1
 util-linux-libs 2.42.4-1
 uvicorn 0.54.0-1
