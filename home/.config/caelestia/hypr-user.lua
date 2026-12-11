@@ -65,3 +65,8 @@ end)
 hl.on("hyprland.start", function()
 	hl.timer(place_second_monitor, { timeout = 1500, type = "oneshot" })
 end)
+
+-- Lid switch: turn only the internal panel off while the lid is closed.
+-- With `keep-awake` active the machine keeps running behind a closed lid.
+hl.bind("switch:on:Lid Switch", hl.dsp.dpms({ monitor = "eDP-1", action = "disable" }), { locked = true })
+hl.bind("switch:off:Lid Switch", hl.dsp.dpms({ monitor = "eDP-1", action = "enable" }), { locked = true })
