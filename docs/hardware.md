@@ -1,6 +1,6 @@
 # Hardware snapshot
 
-Generated: 2026-12-11T04:08:15+01:00
+Generated: 2026-12-12T23:31:00+01:00
 
 ## System
 ```
@@ -25,10 +25,10 @@ Socket(s):                               1
 Stepping:                                0
 Microcode version:                       0xb204037
 Frequency boost:                         enabled
-CPU(s) scaling MHz:                      90%
+CPU(s) scaling MHz:                      61%
 CPU max MHz:                             2000,0000
 CPU min MHz:                             605,2640
-BogoMIPS:                                3992,50
+BogoMIPS:                                3992,21
 Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d amd_lbr_pmc_freeze
 Virtualization:                          AMD-V
 L1d cache:                               576 KiB (12 instances)
@@ -154,7 +154,8 @@ Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 001 Device 002: ID 3277:0060 Shinetech USB2.0 FHD UVC WebCam
 Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-Bus 003 Device 002: ID 0489:e0f5 Foxconn / Hon Hai Wireless_Device
+Bus 003 Device 002: ID 058f:6366 Alcor Micro Corp. Multi Flash Reader
+Bus 003 Device 003: ID 0489:e0f5 Foxconn / Hon Hai Wireless_Device
 Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 005 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 006 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
@@ -165,42 +166,44 @@ Bus 008 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 ## Disks
 ```
 NAME        FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+sda                                                                                
+└─sda1      exfat  1.0         4A21-0000                              69,2G    70% /run/media/kraftstoff/4A21-0000
 nvme0n1                                                                            
 ├─nvme0n1p1 vfat   FAT32 EFI   C212-76CB                                           
 ├─nvme0n1p2 btrfs        ARCH  53034fdb-cae5-4b7d-bf13-cd367d2b0362    1,1T    17% /home
 │                                                                                  /
 ├─nvme0n1p3                                                                        
-├─nvme0n1p4 ntfs               CC66EB1366EAFD58                      222,1G    52% /run/media/kraftstoff/CC66EB1366EAFD58
+├─nvme0n1p4 ntfs               CC66EB1366EAFD58                                    
 └─nvme0n1p5 ntfs               5070DD9A70DD86DE                                    
 ```
 
 ## Memory
 ```
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        15Gi       946Mi       566Mi        14Gi        14Gi
+Mem:            30Gi       4,2Gi        23Gi       107Mi       2,7Gi        26Gi
 Swap:             0B          0B          0B
 ```
 
 ## Filesystems
 ```
 Filesystem     Type      Size  Used Avail Use% Mounted on
-/dev/nvme0n1p2 btrfs     1,4T  239G  1,2T  18% /
+/dev/nvme0n1p2 btrfs     1,4T  240G  1,2T  18% /
 devtmpfs       devtmpfs  4,0M     0  4,0M   0% /dev
-tmpfs          tmpfs      16G   28M   16G   1% /dev/shm
+tmpfs          tmpfs      16G   84M   16G   1% /dev/shm
 efivarfs       efivarfs  128K   56K   68K  46% /sys/firmware/efi/efivars
-tmpfs          tmpfs     6,1G  2,6M  6,1G   1% /run
+tmpfs          tmpfs     6,1G  1,7M  6,1G   1% /run
 none           tmpfs     1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
-tmpfs          tmpfs      16G  270M   15G   2% /tmp
-/dev/nvme0n1p2 btrfs     1,4T  239G  1,2T  18% /home
-tmpfs          tmpfs     3,1G   24M  3,1G   1% /run/user/1000
-/dev/nvme0n1p4 ntfs3     467G  245G  223G  53% /run/media/kraftstoff/CC66EB1366EAFD58
+tmpfs          tmpfs      16G  5,8M   16G   1% /tmp
+/dev/nvme0n1p2 btrfs     1,4T  240G  1,2T  18% /home
+tmpfs          tmpfs     3,1G  440K  3,1G   1% /run/user/1000
+/dev/sda1      exfat     234G  164G   70G  71% /run/media/kraftstoff/4A21-0000
 ```
 
 ## EFI boot entries
 ```
 BootCurrent: 0002
 Timeout: 1 seconds
-BootOrder: 0002,0000,0001
+BootOrder: 0002,0000,0001,0003,0004,0005
 Boot0000  Windows Boot Manager	HD(1,GPT,0080528e-e883-461a-bb8a-6c1fd8c26258,0x800,0x82000)/\EFI\Microsoft\Boot\bootmgfw.efi57494e444f5753000100000088000000780000004200430044004f0042004a004500430054003d007b00390064006500610038003600320063002d0035006300640064002d0034006500370030002d0061006300630031002d006600330032006200330034003400640034003700390035007d00000000000100000010000000040000007fff0400
       dp: 04 01 2a 00 01 00 00 00 00 08 00 00 00 00 00 00 00 20 08 00 00 00 00 00 8e 52 80 00 83 e8 1a 46 bb 8a 6c 1f d8 c2 62 58 02 02 / 04 04 46 00 5c 00 45 00 46 00 49 00 5c 00 4d 00 69 00 63 00 72 00 6f 00 73 00 6f 00 66 00 74 00 5c 00 42 00 6f 00 6f 00 74 00 5c 00 62 00 6f 00 6f 00 74 00 6d 00 67 00 66 00 77 00 2e 00 65 00 66 00 69 00 00 00 / 7f ff 04 00
     data: 57 49 4e 44 4f 57 53 00 01 00 00 00 88 00 00 00 78 00 00 00 42 00 43 00 44 00 4f 00 42 00 4a 00 45 00 43 00 54 00 3d 00 7b 00 39 00 64 00 65 00 61 00 38 00 36 00 32 00 63 00 2d 00 35 00 63 00 64 00 64 00 2d 00 34 00 65 00 37 00 30 00 2d 00 61 00 63 00 63 00 31 00 2d 00 66 00 33 00 32 00 62 00 33 00 34 00 34 00 64 00 34 00 37 00 39 00 35 00 7d 00 00 00 00 00 01 00 00 00 10 00 00 00 04 00 00 00 7f ff 04 00
@@ -209,4 +212,10 @@ Boot0001* GRUB	VenHw(99e275e7-75a0-4b37-a2e6-c5385e6c00cb)
 Boot0002* UEFI OS	HD(1,GPT,0080528e-e883-461a-bb8a-6c1fd8c26258,0x800,0x82000)/\EFI\BOOT\BOOTX64.EFI0000424f
       dp: 04 01 2a 00 01 00 00 00 00 08 00 00 00 00 00 00 00 20 08 00 00 00 00 00 8e 52 80 00 83 e8 1a 46 bb 8a 6c 1f d8 c2 62 58 02 02 / 04 04 30 00 5c 00 45 00 46 00 49 00 5c 00 42 00 4f 00 4f 00 54 00 5c 00 42 00 4f 00 4f 00 54 00 58 00 36 00 34 00 2e 00 45 00 46 00 49 00 00 00 / 7f ff 04 00
     data: 00 00 42 4f
+Boot0003* UEFI:CD/DVD Drive	BBS(129,,0x0)
+      dp: 05 01 09 00 81 00 00 00 00 / 7f ff 04 00
+Boot0004* UEFI:Removable Device	BBS(130,,0x0)
+      dp: 05 01 09 00 82 00 00 00 00 / 7f ff 04 00
+Boot0005* UEFI:Network Device	BBS(131,,0x0)
+      dp: 05 01 09 00 83 00 00 00 00 / 7f ff 04 00
 ```
