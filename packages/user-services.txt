@@ -1,5 +1,4 @@
 UNIT FILE                   STATE   PRESET
-appimagelauncherd.service   enabled enabled
 wireplumber.service         enabled enabled
 xdg-user-dirs.service       enabled enabled
 gnome-keyring-daemon.socket enabled enabled
@@ -9,4 +8,4 @@ pipewire.socket             enabled enabled
 agenda-notify.timer         enabled enabled
 diesel-backup.timer         enabled enabled
 
-9 unit files listed.
+8 unit files listed.

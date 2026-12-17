@@ -1,13 +1,13 @@
 :root {
-  --toolbar-bgcolor: #130d0a !important;
-  --tab-selected-bgcolor: #211713 !important;
-  --arrowpanel-background: #211713 !important;
-  --sidebar-background-color: #130d0a !important;
+  --toolbar-bgcolor: #130c0e !important;
+  --tab-selected-bgcolor: #211719 !important;
+  --arrowpanel-background: #211719 !important;
+  --sidebar-background-color: #130c0e !important;
 }
 #folderTree, #messengerBox {
-  background-color: #130d0a !important;
-  color: #f8e1d7 !important;
+  background-color: #130c0e !important;
+  color: #f7e0e3 !important;
 }
 .tab-background[selected="true"] {
-  background-color: #f7b89b !important;
+  background-color: #f5b6c1 !important;
 }

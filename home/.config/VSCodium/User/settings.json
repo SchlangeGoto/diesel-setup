@@ -37,7 +37,9 @@
     },
     "doxdocgen.generic.boolReturnsTrueFalse": false,
     "terminal.integrated.enableMultiLinePasteWarning": "never",
-    "qt-qml.qmlls.additionalImportPaths": ["/usr/lib/qt6/qml"],
+    "qt-qml.qmlls.additionalImportPaths": [
+        "/usr/lib/qt6/qml"
+    ],
     "[python]": {
         "editor.defaultFormatter": "charliermarsh.ruff"
     },
@@ -46,5 +48,7 @@
     "editor.inlayHints.enabled": "off",
     "qt-qml.qmlls.customExePath": "/usr/bin/qmlls6",
     "qt-qml.doNotAskForQmllsDownload": true,
-    "workbench.colorTheme": "Caelestia"
+    "workbench.colorTheme": "Caelestia",
+    "editor.fontFamily": "Monocraft",
+    "terminal.integrated.fontFamily": "Monocraft"
 }

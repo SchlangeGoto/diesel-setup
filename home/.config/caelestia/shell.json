@@ -1,4 +1,61 @@
 {
+    "appearance": {
+        "font": {
+            "body": {
+                "family": "Monocraft",
+                "large": {
+                    "size": 15
+                },
+                "medium": {
+                    "size": 13
+                },
+                "small": {
+                    "size": 11
+                }
+            },
+            "clock": "Monocraft",
+            "headline": {
+                "family": "Monocraft",
+                "large": {
+                    "size": 30
+                },
+                "medium": {
+                    "size": 27
+                },
+                "small": {
+                    "size": 23
+                }
+            },
+            "label": {
+                "family": "Monocraft",
+                "large": {
+                    "size": 13
+                },
+                "medium": {
+                    "size": 11
+                },
+                "small": {
+                    "size": 10
+                }
+            },
+            "mono": {
+                "family": "Monocraft"
+            },
+            "title": {
+                "family": "Monocraft",
+                "large": {
+                    "size": 21
+                },
+                "medium": {
+                    "size": 15
+                },
+                "small": {
+                    "size": 13
+                }
+            },
+            "workspaces": "Monocraft"
+        }
+    },
     "launcher": {
         "useFuzzy": {
             "schemes": false,

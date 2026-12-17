@@ -1,6 +1,6 @@
 [Desktop Entry]
 Icon=jetbrains-toolbox
-Exec=/opt/jetbrains-toolbox/jetbrains-toolbox --minimize
+Exec=/home/kraftstoff/.local/opt/jetbrains-toolbox/jetbrains-toolbox --minimize
 Version=1.0
 Type=Application
 Categories=Development

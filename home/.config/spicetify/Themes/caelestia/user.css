@@ -126,3 +126,18 @@ button,
   > .os-scrollbar-track {
   width: 4px;
 }
+
+/* caelestia-font start (managed by caelestia-font) */
+:root {
+  --encore-body-font-stack: "Monocraft", sans-serif !important;
+  --encore-title-font-stack: "Monocraft", sans-serif !important;
+  --encore-variable-font-stack: "Monocraft", sans-serif !important;
+  --encore-bodyMono-font-stack: "Monocraft", monospace !important;
+}
+body, button, input, select, textarea {
+  font-family: "Monocraft", sans-serif !important;
+}
+code, pre, kbd, samp {
+  font-family: "Monocraft", monospace !important;
+}
+/* caelestia-font end */

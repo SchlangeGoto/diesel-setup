@@ -1,4 +1,3 @@
-@electron/asar
 defuddle
 docx
 knap

@@ -1,5 +1,5 @@
 [Default Applications]
-application/zip=xarchiver.desktop
+application/zip=org.gnome.FileRoller.desktop
 x-scheme-handler/jetbrains=jetbrainsd.desktop
 x-scheme-handler/discord=vesktop.desktop
 application/octet-stream=codium.desktop
@@ -18,9 +18,10 @@ application/xml=codium.desktop
 inode/directory=thunar.desktop
 application/pdf=org.pwmt.zathura.desktop
 x-scheme-handler/web+msteams=teams-for-linux.desktop
+application/sql=jetbrains-datagrip-e255fd97-34ee-443f-b84a-ad42971a74e4.desktop
 
 [Added Associations]
-application/zip=xarchiver.desktop;
+application/zip=org.gnome.FileRoller.desktop;
 application/x-zerosize=codium.desktop;
 application/octet-stream=dev.zed.Zed.desktop;codium.desktop;
 x-scheme-handler/mailto=userapp-Thunderbird-PY9AW3.desktop;
@@ -38,3 +39,4 @@ application/pdf=firefox.desktop;org.pwmt.zathura.desktop;
 text/markdown=codium.desktop;
 text/plain=dev.zed.Zed.desktop;
 x-scheme-handler/web+msteams=teams-for-linux.desktop;
+application/sql=jetbrains-datagrip-e255fd97-34ee-443f-b84a-ad42971a74e4.desktop;

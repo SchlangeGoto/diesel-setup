@@ -1,16 +1,11 @@
-bambustudio-bin
-bambustudio-bin-debug
 caelestia-cli
 caelestia-firefox-theme
 caelestia-sddm-locklike-git
 caelestia-shell
 darkly-bin
 deepfilternet-plugin-pipewire-bin
-equibop-bin
-java21-openjfx-bin
 jetbrains-toolbox
 learnharness-bin
-mcaselector
 ninvaders
 nsnake
 packettracer

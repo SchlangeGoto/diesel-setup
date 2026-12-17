@@ -24,7 +24,7 @@
     "iconTheme": "Papirus-Dark",
     "iconThemeLight": "Papirus-Light",
     "iconThemeDark": "Papirus-Dark",
-    "postHook": "sudo /usr/share/sddm/themes/caelestia/scripts/sync.sh --posthook && ~/.config/caelestia/scripts/sync-intellij-theme.sh && ~/.config/caelestia/scripts/sync-chromium-theme.sh"
+    "postHook": "sudo /usr/share/sddm/themes/caelestia/scripts/sync.sh --posthook && ~/.config/caelestia/scripts/sync-intellij-theme.sh && ~/.config/caelestia/scripts/sync-chromium-theme.sh; ~/.local/bin/caelestia-font apply >/dev/null 2>&1 || true"
   },
   "toggles": {
     "communication": {

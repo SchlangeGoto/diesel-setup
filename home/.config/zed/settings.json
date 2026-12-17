@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "ui_font_family": "Monocraft",
   "ui_font_size": 16,
   "buffer_font_size": 16,
   "theme": {
@@ -14,7 +15,7 @@
     "light": "One Light",
     "dark": "One Dark"
   },
-  "buffer_font_family": "CaskaydiaCove Nerd Font",
+  "buffer_font_family": "Monocraft",
   "multi_cursor_modifier": "cmd_or_ctrl",
   "languages": {
     "Nix": {

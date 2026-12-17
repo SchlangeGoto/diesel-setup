@@ -52,6 +52,9 @@ hyprpicker
 imagemagick
 imv
 inetutils
+jdk-openjdk
+jdk21-openjdk
+jdk25-openjdk
 lazygit
 libreoffice-fresh
 linux
@@ -86,7 +89,6 @@ pipewire-pulse
 pnpm
 polkit-gnome
 poppler-glib
-prismlauncher
 proton-vpn-cli
 protonmail-bridge
 python-anthropic
@@ -137,6 +139,7 @@ tumbler
 udiskie
 unzip
 usbutils
+uv
 uwsm
 vulkan-radeon
 wireguard-tools

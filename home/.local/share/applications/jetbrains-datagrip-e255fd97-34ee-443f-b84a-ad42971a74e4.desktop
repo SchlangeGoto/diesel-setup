@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=DataGrip 2026.3.1
+Exec="/home/kraftstoff/.local/share/JetBrains/Toolbox/apps/datagrip/bin/datagrip" %u
+Version=1.0
+Type=Application
+Categories=Development;IDE;
+Terminal=false
+Icon=jetbrains-datagrip-e255fd97-34ee-443f-b84a-ad42971a74e4
+X-Icon-Path=/home/kraftstoff/.local/share/icons/hicolor/scalable/apps/jetbrains-datagrip-e255fd97-34ee-443f-b84a-ad42971a74e4.svg
+X-Installed-Icon-Cache-Path=/home/kraftstoff/.local/share/icons/hicolor
+X-Icon-Name-Before-Sanitization=jetbrains-datagrip-e255fd97-34ee-443f-b84a-ad42971a74e4.desktop.icon.svg
+Comment=The IDE for databases and SQL
+StartupWMClass=jetbrains-datagrip
+StartupNotify=true
