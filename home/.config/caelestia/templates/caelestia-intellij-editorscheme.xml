@@ -2,6 +2,7 @@
   <colors>
     <option name="ADDED_LINES_COLOR" value="{{ tertiary.hex }}"/>
     <option name="ANNOTATIONS_COLOR" value="{{ onSurface.hex }}"/>
+    <option name="ANNOTATIONS_LAST_COMMIT_COLOR" value="{{ onSurfaceVariant.hex }}"/>
     <option name="BLOCK_TERMINAL_BLOCK_BACKGROUND_END" value="{{ surfaceContainerLowest.hex }}"/>
     <option name="BLOCK_TERMINAL_BLOCK_BACKGROUND_START" value="{{ surfaceContainerLowest.hex }}"/>
     <option name="BLOCK_TERMINAL_DEFAULT_BACKGROUND" value="{{ surface.hex }}"/>
@@ -18,7 +19,9 @@
     <option name="DELETED_LINES_COLOR" value="{{ errorContainer.hex }}"/>
     <option name="DIFF_SEPARATORS_BACKGROUND" value="{{ overlay0.hex }}"/>
     <option name="DOCUMENTATION_COLOR" value="{{ surfaceContainerLow.hex }}"/>
+    <option name="DOC_COMMENT_GUIDE" value="{{ outline.hex }}"/>
     <option name="DOC_COMMENT_LINK" value="{{ primary.hex }}"/>
+    <option name="EDITOR_GUTTER_BACKGROUND" value="{{ surface.hex }}"/>
     <option name="ERROR_HINT" value="{{ errorContainer.hex }}"/> <!-- Can't figure out how to edit foreground colour so stock red honestly looks better for all dark flavours -->
     <option name="FILESTATUS_ADDED" value="{{ tertiary.hex }}"/>
     <option name="FILESTATUS_COPIED" value="{{ tertiary.hex }}"/>
@@ -35,6 +38,7 @@
     <option name="FILESTATUS_MODIFIED" value="{{ primary.hex }}"/>
     <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="{{ primary.hex }}"/>
     <option name="FILESTATUS_NOT_CHANGED_RECURSIVE" value="{{ primary.hex }}"/>
+    <option name="FILESTATUS_RENAMED" value="{{ primary.hex }}"/>
     <option name="FILESTATUS_SUPPRESSED" value="{{ overlay2.hex }}"/>
     <option name="FILESTATUS_SWITCHED" value="{{ secondary.hex }}"/>
     <option name="FILESTATUS_UNKNOWN" value="{{ secondary.hex }}"/>
@@ -43,12 +47,16 @@
     <option name="FILESTATUS_modifiedOutside" value="{{ primary.hex }}"/>
     <option name="FOLDED_TEXT_BORDER_COLOR" value="{{ outlineVariant.hex }}"/>
     <option name="GUTTER_BACKGROUND" value="{{ surface.hex }}"/>
+    <option name="HINT_BORDER" value="{{ outlineVariant.hex }}"/>
     <option name="HTML_TAG_TREE_LEVEL0" value="{{ error.hex }}"/>
     <option name="HTML_TAG_TREE_LEVEL1" value="{{ secondary.hex }}"/>
     <option name="HTML_TAG_TREE_LEVEL2" value="{{ tertiary.hex }}"/>
     <option name="HTML_TAG_TREE_LEVEL3" value="{{ primary.hex }}"/>
     <option name="HTML_TAG_TREE_LEVEL4" value="{{ secondary.hex }}"/>
     <option name="HTML_TAG_TREE_LEVEL5" value="{{ primary.hex }}"/>
+    <option name="IGNORED_ADDED_LINES_BORDER_COLOR" value="{{ tertiaryContainer.hex }}"/>
+    <option name="IGNORED_DELETED_LINES_BORDER_COLOR" value="{{ errorContainer.hex }}"/>
+    <option name="IGNORED_MODIFIED_LINES_BORDER_COLOR" value="{{ primaryContainer.hex }}"/>
     <option name="INDENT_GUIDE" value="{{ surfaceContainerHigh.hex }}"/>
     <option name="INFORMATION_HINT" value="{{ surface0.hex }}"/>
     <option name="INLINE_REFACTORING_SETTINGS_DEFAULT" value="{{ surface0.hex }}"/>

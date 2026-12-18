@@ -1,0 +1,13 @@
+[Unit]
+Description=Touchpad edge gestures (brightness and volume)
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/touchpad-edge-gestures
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=graphical-session.target

@@ -18,41 +18,41 @@
    --------------------------------------------------------------------------- */
 
 :root {
-  --caelestia-bg: #130c0e !important;
-  --caelestia-bg-dim: #130c0e !important;
+  --caelestia-bg: #110d10 !important;
+  --caelestia-bg-dim: #110d10 !important;
   --caelestia-bg-lowest: #000000 !important;
-  --caelestia-bg-low: #1a1113 !important;
-  --caelestia-bg-container: #211719 !important;
-  --caelestia-bg-high: #281d1f !important;
-  --caelestia-bg-highest: #2f2225 !important;
+  --caelestia-bg-low: #171216 !important;
+  --caelestia-bg-container: #1e181d !important;
+  --caelestia-bg-high: #251d23 !important;
+  --caelestia-bg-highest: #2c232a !important;
 
-  --caelestia-fg: #f7e0e3 !important;
-  --caelestia-fg-muted: #bba6a9 !important;
-  --caelestia-outline: #837173 !important;
-  --caelestia-outline-variant: #534446 !important;
+  --caelestia-fg: #f1e1eb !important;
+  --caelestia-fg-muted: #b5a7b1 !important;
+  --caelestia-outline: #7e727b !important;
+  --caelestia-outline-variant: #4f454d !important;
 
-  --caelestia-primary: #f5b6c1 !important;
-  --caelestia-on-primary: #5f333c !important;
-  --caelestia-primary-container: #74454e !important;
-  --caelestia-on-primary-container: #ffdadf !important;
+  --caelestia-primary: #e4bade !important;
+  --caelestia-on-primary: #553653 !important;
+  --caelestia-primary-container: #684866 !important;
+  --caelestia-on-primary-container: #ffd7f9 !important;
 
-  --caelestia-secondary: #e4bdc3 !important;
-  --caelestia-on-secondary: #54393e !important;
-  --caelestia-secondary-container: #4f3439 !important;
-  --caelestia-on-secondary-container: #ddb6bc !important;
+  --caelestia-secondary: #d9bfd4 !important;
+  --caelestia-on-secondary: #4d3a4b !important;
+  --caelestia-secondary-container: #483646 !important;
+  --caelestia-on-secondary-container: #d1b8cc !important;
 
-  --caelestia-tertiary: #ffe7fd !important;
-  --caelestia-on-tertiary: #6e4d71 !important;
-  --caelestia-tertiary-container: #fdd2fe !important;
-  --caelestia-on-tertiary-container: #654568 !important;
+  --caelestia-tertiary: #ffcacf !important;
+  --caelestia-on-tertiary: #6f3c42 !important;
+  --caelestia-tertiary-container: #fdb7be !important;
+  --caelestia-on-tertiary-container: #64333a !important;
 
-  --caelestia-error: #fa746f !important;
-  --caelestia-on-error: #490006 !important;
-  --caelestia-error-container: #871f21 !important;
-  --caelestia-on-error-container: #ff9993 !important;
+  --caelestia-error: #f97386 !important;
+  --caelestia-on-error: #490013 !important;
+  --caelestia-error-container: #871c34 !important;
+  --caelestia-on-error-container: #ff97a3 !important;
 
-  --caelestia-inverse-bg: #fff8f7 !important;
-  --caelestia-inverse-fg: #5d5354 !important;
+  --caelestia-inverse-bg: #fff7fa !important;
+  --caelestia-inverse-fg: #5a5358 !important;
   --caelestia-shadow: #000000 !important;
   --caelestia-scrim: #000000 !important;
 

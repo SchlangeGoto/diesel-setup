@@ -120,6 +120,7 @@ smartmontools
 speedtest-cli
 starship
 sudo
+tailscale
 telegram-desktop
 tesseract
 tesseract-data-deu

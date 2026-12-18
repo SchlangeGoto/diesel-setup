@@ -1,9 +1,11 @@
+ M components/controls/FilledSlider.qml
  M modules/launcher/Content.qml
  M modules/launcher/ContentList.qml
  M modules/launcher/services/Actions.qml
  M modules/lock/Center.qml
  M modules/lock/Content.qml
  M modules/lock/center/Clock.qml
+ M modules/osd/Content.qml
 ?? modules/launcher/FontList.qml
 ?? modules/launcher/items/FontItem.qml
 ?? modules/launcher/services/Fonts.qml

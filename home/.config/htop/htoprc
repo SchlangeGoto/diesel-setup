@@ -38,58 +38,58 @@ color_scheme=6
 
 # Custom color definitions using template variables
 # Main interface colors
-color_background=#130c0e
-color_text=#f7e0e3
-color_highlight=#f5b6c1
-color_selected=#211719
+color_background=#110d10
+color_text=#f1e1eb
+color_highlight=#e4bade
+color_selected=#1e181d
 
 # CPU meter colors (gradient)
 color_cpu_low=#ffd8c5
-color_cpu_med=#ffedeb
-color_cpu_high=#ff94ad
+color_cpu_med=#ffedf1
+color_cpu_high=#ec99da
 
 # Memory meter colors
-color_mem_used=#f9a1d7
-color_mem_buffers=#ffdb94
-color_mem_cache=#f2b2f2
+color_mem_used=#dda9f7
+color_mem_buffers=#dedcff
+color_mem_cache=#deb8ff
 color_mem_available=#ffd8c5
 
 # Process list colors
-color_process_normal=#f7e0e3
+color_process_normal=#f1e1eb
 color_process_running=#ffd8c5
-color_process_sleeping=#837173
-color_process_zombie=#ff94ad
-color_process_stopped=#ffedeb
+color_process_sleeping=#7e727b
+color_process_zombie=#ec99da
+color_process_stopped=#ffedf1
 
 # Header and border colors
-color_header=#bba6a9
-color_border=#837173
-color_separator=#534446
+color_header=#b5a7b1
+color_border=#7e727b
+color_separator=#4f454d
 
 # Function key colors
-color_function_key=#ffe7fd
-color_function_desc=#f7e0e3
+color_function_key=#ffcacf
+color_function_desc=#f1e1eb
 
 # Tree view colors
-color_tree_line=#837173
-color_tree_collapsed=#f5b6c1
-color_tree_expanded=#e4bdc3
+color_tree_line=#7e727b
+color_tree_collapsed=#e4bade
+color_tree_expanded=#d9bfd4
 
 # Load average colors
 color_load_low=#ffd8c5
-color_load_med=#ffedeb
-color_load_high=#ff94ad
+color_load_med=#ffedf1
+color_load_high=#ec99da
 
 # Priority colors
-color_priority_high=#ff94ad
-color_priority_normal=#f7e0e3
-color_priority_low=#837173
+color_priority_high=#ec99da
+color_priority_normal=#f1e1eb
+color_priority_low=#7e727b
 
 # Swap meter colors
-color_swap_used=#f5aab8
-color_swap_cache=#ffbdc0
+color_swap_used=#e6add6
+color_swap_cache=#fcbbdd
 
 # Temperature colors (if enabled)
 color_temp_cool=#ffd8c5
-color_temp_warm=#ffedeb
-color_temp_hot=#ff94ad
+color_temp_warm=#ffedf1
+color_temp_hot=#ec99da

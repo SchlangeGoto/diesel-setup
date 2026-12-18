@@ -20,13 +20,12 @@ ensure_live_reload() {
     local script_dir="$JETBRAINS_CONFIG/$product/live-plugins/reload-theme"
     local script="$script_dir/plugin.groovy"
 
-    # Only install for IDEs that already have LivePlugin; never overwrite a
-    # script that is already running (that would spawn duplicate watchers).
+    # Only install for IDEs that already have LivePlugin.
     [[ -d "$live_plugin" ]] || return 0
-    [[ -f "$script" ]] && return 0
 
     mkdir -p "$script_dir"
-    cat > "$script" <<'GROOVY'
+    local tmp="$script_dir/.plugin.groovy.tmp"
+    cat > "$tmp" <<'GROOVY'
 import com.intellij.ide.plugins.DynamicPlugins
 import com.intellij.ide.plugins.PluginManagerCore
 import com.intellij.openapi.extensions.PluginId
@@ -38,41 +37,97 @@ Path watchDir = Paths.get("__WATCH_DIR__")
 
 def pluginId = PluginId.getId(pluginIdString)
 def watcher = FileSystems.default.newWatchService()
-watchDir.register(watcher, StandardWatchEventKinds.ENTRY_MODIFY, StandardWatchEventKinds.ENTRY_CREATE)
+watchDir.register(
+    watcher,
+    StandardWatchEventKinds.ENTRY_MODIFY,
+    StandardWatchEventKinds.ENTRY_CREATE,
+    StandardWatchEventKinds.ENTRY_DELETE
+)
 
 println "Auto-reloader active. Watching directory: ${watchDir}"
+
+def reloadTheme = {
+    def dynamicPlugins = DynamicPlugins.INSTANCE
+    def pluginDescriptor = PluginManagerCore.findPlugin(pluginId)
+    if (pluginDescriptor == null) {
+        println "Plugin ID '${pluginIdString}' not found."
+        return
+    }
+
+    // IntelliJ 2026.3 removed DynamicPlugins.UnloadPluginOptions and made
+    // loadPlugin take a nullable Project. Resolve both APIs reflectively so
+    // the same script keeps working across IDE versions.
+    def unloadOne = dynamicPlugins.class.methods.find { it.name == 'unloadPlugin' && it.parameterCount == 1 }
+    def unloadTwo = dynamicPlugins.class.methods.find { it.name == 'unloadPlugin' && it.parameterCount == 2 }
+    boolean unloaded = false
+    if (unloadOne != null) {
+        unloaded = unloadOne.invoke(dynamicPlugins, [pluginDescriptor] as Object[]) as boolean
+    } else if (unloadTwo != null) {
+        def optionsType = unloadTwo.parameterTypes[1]
+        def options = optionsType.getDeclaredConstructor().newInstance()
+        unloaded = unloadTwo.invoke(dynamicPlugins, [pluginDescriptor, options] as Object[]) as boolean
+    }
+
+    if (!unloaded) {
+        println "Failed to unload theme plugin."
+        return
+    }
+
+    def loadOne = dynamicPlugins.class.methods.find { it.name == 'loadPlugin' && it.parameterCount == 1 }
+    def loadTwo = dynamicPlugins.class.methods.find { it.name == 'loadPlugin' && it.parameterCount == 2 }
+    boolean loaded = false
+    if (loadOne != null) {
+        loaded = loadOne.invoke(dynamicPlugins, [pluginDescriptor] as Object[]) as boolean
+    } else if (loadTwo != null) {
+        loaded = loadTwo.invoke(dynamicPlugins, [pluginDescriptor, null] as Object[]) as boolean
+    }
+    if (loaded) {
+        println "Theme auto-reloaded successfully at ${new Date().format('HH:mm:ss')}"
+    } else {
+        println "Failed to load theme plugin."
+    }
+}
 
 new Thread({
     while (true) {
         def key = watcher.take()
         boolean hasChanged = false
         for (def event : key.pollEvents()) {
-            hasChanged = true
-        }
-        if (hasChanged) {
-            Thread.sleep(300)
-            ApplicationManager.application.invokeLater {
-                def pluginDescriptor = PluginManagerCore.getPlugin(pluginId)
-                if (pluginDescriptor != null) {
-                    boolean unloaded = DynamicPlugins.INSTANCE.unloadPlugin(pluginDescriptor, new DynamicPlugins.UnloadPluginOptions())
-                    if (unloaded) {
-                        DynamicPlugins.INSTANCE.loadPlugin(pluginDescriptor)
-                        println "Theme auto-reloaded successfully at ${new Date().format('HH:mm:ss')}"
-                    } else {
-                        println "Failed to unload theme plugin."
-                    }
-                } else {
-                    println "Plugin ID '${pluginIdString}' not found."
-                }
+            if (event.kind() == StandardWatchEventKinds.OVERFLOW) continue
+            def filename = event.context()?.toString()
+            if (filename == 'caelestia.theme.json' || filename == 'caelestia.theme.xml') {
+                hasChanged = true
             }
         }
         key.reset()
+        if (hasChanged) {
+            Thread.sleep(300)
+            while (true) {
+                def extra = watcher.poll()
+                if (extra == null) break
+                extra.pollEvents()
+                extra.reset()
+            }
+            ApplicationManager.application.invokeLater {
+                try {
+                    reloadTheme()
+                } catch (Throwable t) {
+                    println "Theme auto-reload failed: ${t}"
+                }
+            }
+        }
     }
 }).start()
 GROOVY
 
-    sed -i "s|__WATCH_DIR__|$classes_dir|" "$script"
-    echo "  ✓ live reload watcher: $product"
+    sed -i "s|__WATCH_DIR__|$classes_dir|" "$tmp"
+    chmod 644 "$tmp"
+    if [[ -f "$script" ]] && cmp -s "$tmp" "$script"; then
+        rm -f "$tmp"
+        return 0
+    fi
+    mv "$tmp" "$script"
+    echo "  ✓ live reload watcher updated: $product"
 }
 
 mode="${SCHEME_MODE:-$(caelestia scheme get -m 2>/dev/null || echo dark)}"
@@ -125,5 +180,5 @@ if [[ "$found" -eq 0 ]]; then
 fi
 
 echo
-echo "Done. IntelliJ and PyCharm reload live through the reload-theme"
-echo "LivePlugin script; other JetBrains IDEs pick it up on next start."
+echo "Done. JetBrains IDEs with the reload-theme LivePlugin script reload live;"
+echo "others pick up theme changes on next start."

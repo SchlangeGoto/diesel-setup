@@ -19,6 +19,7 @@ inode/directory=thunar.desktop
 application/pdf=org.pwmt.zathura.desktop
 x-scheme-handler/web+msteams=teams-for-linux.desktop
 application/sql=jetbrains-datagrip-e255fd97-34ee-443f-b84a-ad42971a74e4.desktop
+x-scheme-handler/t3code=com.t3tools.T3Code.desktop
 
 [Added Associations]
 application/zip=org.gnome.FileRoller.desktop;

@@ -22,9 +22,9 @@
   // Default: Nomic Embed v1 (768 dimensions, 8192 context, multilingual)
   "embeddingModel": "Xenova/nomic-embed-text-v1",
 
-  // Opt-in Nomic task prefixes (search_document: / search_query:). After enabling,
-  // re-index existing memories so store and query vectors stay aligned.
-  // "embeddingUseTaskPrefixes": true,
+  // Keep false to match existing shards created before 3.0's prefix default.
+  // Enabling requires re-embedding all stored memories first.
+  "embeddingUseTaskPrefixes": false,
 
   // Local pooling: "mean" (default) | "cls" | "last_token".
   // Unset → model preset (bge-m3=cls, Qwen3-Embedding=last_token) or "mean".
@@ -143,12 +143,12 @@
    // invalid values fall back to the default; numeric strings are coerced):
    // "opencodeTimeoutMs": 180000,
 
-   // Active setting: small, fast Haiku model from the OpenCode Go subscription.
-   // Background summarization does not need a flagship model; this keeps
-   // auto-capture cheap and well inside the default 90s timeout.
+   // Active setting: DeepSeek V4.1 Flash via OpenCode Go with low reasoning.
+   // Same Go subscription gives roughly 4x more usage than GPT-6 Luna; for
+   // short structured memory summaries the quality is sufficient.
    "opencodeProvider": "opencode-go",
-   "opencodeModel": "claude-haiku-5-5",
-   "opencodeVariant": "none",
+   "opencodeModel": "deepseek-v4.1-flash",
+   "opencodeVariant": "low",
 
    // ============================================
    // Auto-Capture Settings
@@ -350,7 +350,8 @@
 
   // Automatically update when installed as opencode-mem@latest (or a range).
   // Pinned versions like opencode-mem@2.26.0 are never auto-updated.
-  "autoUpdate": true,
+  // Disabled while the local Copilot Auto chat-path patch is in the cached plugin.
+  "autoUpdate": false,
 
   // Recover a store whose Turso WAL index is stale (a leftover -tshm/-shm, often
   // beside a 0-byte -wal). The guard copies the main .db, verifies it with

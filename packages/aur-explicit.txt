@@ -1,9 +1,11 @@
+antigravity-cli
 caelestia-cli
 caelestia-firefox-theme
 caelestia-sddm-locklike-git
 caelestia-shell
 darkly-bin
 deepfilternet-plugin-pipewire-bin
+hermes-agent-desktop-bin
 jetbrains-toolbox
 learnharness-bin
 ninvaders
@@ -16,6 +18,7 @@ qtengine
 spicetify-cli
 spicetify-marketplace-bin
 spotify
+t3code-bin
 teams-for-linux
 timeshift-autosnap
 todoist-appimage

@@ -10,8 +10,9 @@ NetworkManager.service             enabled disabled
 proton.VPN.service                 enabled disabled
 sddm.service                       enabled disabled
 systemd-timesyncd.service          enabled enabled
+tailscaled.service                 enabled disabled
 docker.socket                      enabled disabled
 systemd-userdbd.socket             enabled enabled
 remote-fs.target                   enabled enabled
 
-14 unit files listed.
+15 unit files listed.
