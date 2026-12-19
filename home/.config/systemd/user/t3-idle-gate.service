@@ -1,0 +1,14 @@
+[Unit]
+Description=T3 idle gate for diesel (idefix agents borrow while idle 10 minutes)
+After=graphical-session.target t3-idle-probe.service
+Wants=t3-idle-probe.service
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/kraftstoff/.local/bin/t3-idle-gate.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

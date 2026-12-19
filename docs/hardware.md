@@ -1,6 +1,6 @@
 # Hardware snapshot
 
-Generated: 2026-12-18T10:39:46+01:00
+Generated: 2026-12-19T04:05:46+01:00
 
 ## System
 ```
@@ -25,7 +25,7 @@ Socket(s):                               1
 Stepping:                                0
 Microcode version:                       0xb204037
 Frequency boost:                         enabled
-CPU(s) scaling MHz:                      59%
+CPU(s) scaling MHz:                      37%
 CPU max MHz:                             5157,8950
 CPU min MHz:                             605,2640
 BogoMIPS:                                3992,22
@@ -167,7 +167,7 @@ Bus 008 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 NAME        FSTYPE FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 nvme0n1                                                                            
 ├─nvme0n1p1 vfat   FAT32 EFI   C212-76CB                                           
-├─nvme0n1p2 btrfs        ARCH  53034fdb-cae5-4b7d-bf13-cd367d2b0362    1,1T    16% /home
+├─nvme0n1p2 btrfs        ARCH  53034fdb-cae5-4b7d-bf13-cd367d2b0362    1,2T    15% /home
 │                                                                                  /
 ├─nvme0n1p3                                                                        
 ├─nvme0n1p4 ntfs               CC66EB1366EAFD58                      111,4G    76% /run/media/kraftstoff/CC66EB1366EAFD58
@@ -177,22 +177,22 @@ nvme0n1
 ## Memory
 ```
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        11Gi       1,5Gi       180Mi        17Gi        18Gi
+Mem:            30Gi        17Gi       2,7Gi       333Mi        10Gi        12Gi
 Swap:             0B          0B          0B
 ```
 
 ## Filesystems
 ```
 Filesystem     Type      Size  Used Avail Use% Mounted on
-/dev/nvme0n1p2 btrfs     1,4T  220G  1,2T  16% /
+/dev/nvme0n1p2 btrfs     1,4T  213G  1,2T  16% /
 devtmpfs       devtmpfs  4,0M     0  4,0M   0% /dev
-tmpfs          tmpfs      16G  9,7M   16G   1% /dev/shm
+tmpfs          tmpfs      16G   24M   16G   1% /dev/shm
 efivarfs       efivarfs  128K   56K   68K  46% /sys/firmware/efi/efivars
 tmpfs          tmpfs     6,1G  1,8M  6,1G   1% /run
-tmpfs          tmpfs      16G   56M   16G   1% /tmp
+tmpfs          tmpfs      16G   97M   16G   1% /tmp
 none           tmpfs     1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
-/dev/nvme0n1p2 btrfs     1,4T  220G  1,2T  16% /home
-tmpfs          tmpfs     3,1G   12M  3,1G   1% /run/user/1000
+/dev/nvme0n1p2 btrfs     1,4T  213G  1,2T  16% /home
+tmpfs          tmpfs     3,1G   18M  3,1G   1% /run/user/1000
 /dev/nvme0n1p4 ntfs3     467G  356G  112G  77% /run/media/kraftstoff/CC66EB1366EAFD58
 ```
 

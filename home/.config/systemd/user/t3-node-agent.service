@@ -1,0 +1,21 @@
+[Unit]
+Description=T3 fleet node agent (interactive host: diesel)
+After=graphical-session.target t3-idle-gate.service
+Wants=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/kraftstoff/Projects/System/t3-fleet
+Environment=HOME=/home/kraftstoff
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+Environment=WAYLAND_DISPLAY=wayland-1
+Environment=PATH=/home/kraftstoff/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/kraftstoff/Projects/System/t3-fleet/.venv/bin/t3-node-agent --config /home/kraftstoff/.config/t3-fleet/node.json
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
