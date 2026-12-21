@@ -1,6 +1,7 @@
 UNIT FILE                      STATE   PRESET
 t3-idle-gate.service           enabled enabled
 t3-idle-probe.service          enabled enabled
+t3-meter-collector.service     enabled enabled
 t3-node-agent.service          enabled enabled
 touchpad-edge-gestures.service enabled enabled
 wireplumber.service            enabled enabled
@@ -12,4 +13,4 @@ pipewire.socket                enabled enabled
 agenda-notify.timer            enabled enabled
 diesel-backup.timer            enabled enabled
 
-12 unit files listed.
+13 unit files listed.

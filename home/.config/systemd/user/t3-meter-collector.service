@@ -1,0 +1,16 @@
+[Unit]
+Description=T3 Meter collector (diesel)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/kraftstoff/Projects/System/t3-fleet
+Environment=HOME=/home/kraftstoff
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/kraftstoff/Projects/System/t3-fleet/.venv/bin/t3-meter collect --server https://t3-idefix.taild6d13d.ts.net:4780 --token-file /home/kraftstoff/.config/t3-meter/token --state-dir /home/kraftstoff/.local/state/t3-meter --host diesel --t3-home /home/kraftstoff/.t3 --opencode-db /home/kraftstoff/.local/share/opencode/opencode.db
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
