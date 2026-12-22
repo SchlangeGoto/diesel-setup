@@ -1,55 +1,55 @@
 [mgr]
-cwd = { fg = "#e4bade" }
+cwd = { fg = "#b0cdbe" }
 
-hovered         = { fg = "#f1e1eb", bg = "#2c232a" }
+hovered         = { fg = "#e3e2e0", bg = "#424844" }
 preview_hovered = { underline = true }
 
-find_keyword  = { fg = "#d9bfd4", italic = true }
-find_position = { fg = "#ffcacf", bg = "reset", italic = true }
+find_keyword  = { fg = "#bec9c2", italic = true }
+find_position = { fg = "#bcc6df", bg = "reset", italic = true }
 
-marker_copied   = { fg = "#ffcacf", bg = "#ffcacf" }
-marker_cut      = { fg = "#f97386", bg = "#f97386" }
-marker_marked   = { fg = "#e4bade", bg = "#e4bade" }
-marker_selected = { fg = "#d9bfd4", bg = "#d9bfd4" }
+marker_copied   = { fg = "#bcc6df", bg = "#bcc6df" }
+marker_cut      = { fg = "#ffb4ab", bg = "#ffb4ab" }
+marker_marked   = { fg = "#b0cdbe", bg = "#b0cdbe" }
+marker_selected = { fg = "#bec9c2", bg = "#bec9c2" }
 
-tab_active   = { fg = "#553653", bg = "#e4bade" }
-tab_inactive = { fg = "#b5a7b1", bg = "#2c232a" }
+tab_active   = { fg = "#1c352b", bg = "#b0cdbe" }
+tab_inactive = { fg = "#c2c8c3", bg = "#424844" }
 
 border_symbol = "│"
-border_style  = { fg = "#7e727b" }
+border_style  = { fg = "#8c928e" }
 
 [status]
-separator_style = { fg = "#2c232a", bg = "#2c232a" }
+separator_style = { fg = "#424844", bg = "#424844" }
 
-mode_normal_main = { fg = "#553653", bg = "#e4bade", bold = true }
-mode_normal_alt  = { fg = "#e4bade", bg = "#2c232a" }
-mode_select_main = { fg = "#4d3a4b", bg = "#d9bfd4", bold = true }
-mode_select_alt  = { fg = "#d9bfd4", bg = "#2c232a" }
-mode_unset_main  = { fg = "#6f3c42", bg = "#ffcacf", bold = true }
-mode_unset_alt   = { fg = "#ffcacf", bg = "#2c232a" }
+mode_normal_main = { fg = "#1c352b", bg = "#b0cdbe", bold = true }
+mode_normal_alt  = { fg = "#b0cdbe", bg = "#424844" }
+mode_select_main = { fg = "#29332e", bg = "#bec9c2", bold = true }
+mode_select_alt  = { fg = "#bec9c2", bg = "#424844" }
+mode_unset_main  = { fg = "#273044", bg = "#bcc6df", bold = true }
+mode_unset_alt   = { fg = "#bcc6df", bg = "#424844" }
 
-progress_label  = { fg = "#f1e1eb", bold = true }
-progress_normal = { fg = "#e4bade", bg = "#2c232a" }
-progress_error  = { fg = "#f97386", bg = "#2c232a" }
+progress_label  = { fg = "#e3e2e0", bold = true }
+progress_normal = { fg = "#b0cdbe", bg = "#424844" }
+progress_error  = { fg = "#ffb4ab", bg = "#424844" }
 
 [input]
-border = { fg = "#e4bade" }
+border = { fg = "#b0cdbe" }
 
 [select]
-border = { fg = "#e4bade" }
-active = { fg = "#d9bfd4" }
+border = { fg = "#b0cdbe" }
+active = { fg = "#bec9c2" }
 
 [tasks]
-border  = { fg = "#e4bade" }
+border  = { fg = "#b0cdbe" }
 hovered = { underline = true }
 
 [which]
-cand            = { fg = "#d9bfd4" }
-rest            = { fg = "#b5a7b1" }
-desc            = { fg = "#e4bade" }
-separator_style = { fg = "#7e727b" }
+cand            = { fg = "#bec9c2" }
+rest            = { fg = "#c2c8c3" }
+desc            = { fg = "#b0cdbe" }
+separator_style = { fg = "#8c928e" }
 
 [notify]
-title_info  = { fg = "#e4bade" }
-title_warn  = { fg = "#ffcacf" }
-title_error = { fg = "#f97386" }
+title_info  = { fg = "#b0cdbe" }
+title_warn  = { fg = "#bcc6df" }
+title_error = { fg = "#ffb4ab" }

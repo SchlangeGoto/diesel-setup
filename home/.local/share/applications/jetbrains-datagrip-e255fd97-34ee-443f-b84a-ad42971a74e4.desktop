@@ -1,5 +1,5 @@
 [Desktop Entry]
-Name=DataGrip 2026.3.1
+Name=DataGrip 2026.3.2
 Exec="/home/kraftstoff/.local/share/JetBrains/Toolbox/apps/datagrip/bin/datagrip" %u
 Version=1.0
 Type=Application

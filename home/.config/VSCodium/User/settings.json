@@ -50,5 +50,6 @@
     "qt-qml.doNotAskForQmllsDownload": true,
     "workbench.colorTheme": "Caelestia",
     "editor.fontFamily": "Monocraft",
-    "terminal.integrated.fontFamily": "Monocraft"
+    "terminal.integrated.fontFamily": "Monocraft",
+    "security.promptForRemoteFileProtocolHandling": false
 }

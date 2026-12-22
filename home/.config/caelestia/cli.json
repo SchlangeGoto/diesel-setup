@@ -3,7 +3,7 @@
     "extraArgs": []
   },
   "wallpaper": {
-    "postHook": "sudo /usr/share/sddm/themes/caelestia/scripts/sync.sh --posthook && ~/.config/caelestia/scripts/sync-intellij-theme.sh"
+    "postHook": "sudo /usr/share/sddm/themes/caelestia/scripts/sync.sh --posthook"
   },
   "theme": {
     "enableTerm": true,

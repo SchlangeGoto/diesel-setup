@@ -1,6 +1,6 @@
 # Hardware snapshot
 
-Generated: 2026-12-21T04:08:11+01:00
+Generated: 2026-12-22T07:57:15+01:00
 
 ## System
 ```
@@ -25,10 +25,10 @@ Socket(s):                               1
 Stepping:                                0
 Microcode version:                       0xb204037
 Frequency boost:                         enabled
-CPU(s) scaling MHz:                      58%
+CPU(s) scaling MHz:                      59%
 CPU max MHz:                             2000,0000
 CPU min MHz:                             605,2640
-BogoMIPS:                                3992,82
+BogoMIPS:                                3992,12
 Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d amd_lbr_pmc_freeze
 Virtualization:                          AMD-V
 L1d cache:                               576 KiB (12 instances)
@@ -170,30 +170,29 @@ nvme0n1
 ├─nvme0n1p2 btrfs        ARCH  53034fdb-cae5-4b7d-bf13-cd367d2b0362    1,1T    16% /home
 │                                                                                  /
 ├─nvme0n1p3                                                                        
-├─nvme0n1p4 ntfs               CC66EB1366EAFD58                      111,4G    76% /run/media/kraftstoff/CC66EB1366EAFD58
+├─nvme0n1p4 ntfs               CC66EB1366EAFD58                                    
 └─nvme0n1p5 ntfs               5070DD9A70DD86DE                                    
 ```
 
 ## Memory
 ```
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        17Gi       935Mi       1,4Gi        13Gi        13Gi
+Mem:            30Gi       8,8Gi        14Gi        72Mi       7,4Gi        21Gi
 Swap:             0B          0B          0B
 ```
 
 ## Filesystems
 ```
 Filesystem     Type      Size  Used Avail Use% Mounted on
-/dev/nvme0n1p2 btrfs     1,4T  226G  1,2T  17% /
+/dev/nvme0n1p2 btrfs     1,4T  229G  1,2T  17% /
 devtmpfs       devtmpfs  4,0M     0  4,0M   0% /dev
-tmpfs          tmpfs      16G  5,3M   16G   1% /dev/shm
+tmpfs          tmpfs      16G  412K   16G   1% /dev/shm
 efivarfs       efivarfs  128K   56K   68K  46% /sys/firmware/efi/efivars
-tmpfs          tmpfs     6,1G  1,8M  6,1G   1% /run
-tmpfs          tmpfs      16G 1008M   15G   7% /tmp
+tmpfs          tmpfs     6,1G  1,7M  6,1G   1% /run
+tmpfs          tmpfs      16G   27M   16G   1% /tmp
 none           tmpfs     1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
-/dev/nvme0n1p2 btrfs     1,4T  226G  1,2T  17% /home
-tmpfs          tmpfs     3,1G   40M  3,1G   2% /run/user/1000
-/dev/nvme0n1p4 ntfs3     467G  356G  112G  77% /run/media/kraftstoff/CC66EB1366EAFD58
+/dev/nvme0n1p2 btrfs     1,4T  229G  1,2T  17% /home
+tmpfs          tmpfs     3,1G  452K  3,1G   1% /run/user/1000
 ```
 
 ## EFI boot entries
