@@ -7,6 +7,7 @@ darkly-bin
 deepfilternet-plugin-pipewire-bin
 hermes-agent-desktop-bin
 jetbrains-toolbox
+lavat
 learnharness-bin
 ninvaders
 nsnake
