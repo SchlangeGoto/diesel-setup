@@ -1,0 +1,12 @@
+[Unit]
+Description=Check r/OpenSignups + TorrentLeech news for TorrentLeech signups every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=15s
+RandomizedDelaySec=20s
+Unit=opensignups-watch.service
+
+[Install]
+WantedBy=timers.target

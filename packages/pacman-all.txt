@@ -114,7 +114,6 @@ easyeffects 8.3.3-1
 efibootmgr 18-4
 efivar 39-2
 electron43 43.8.9-1
-electron44 44.11.2-1
 elfutils 0.197-1
 enchant 2.8.22-1
 exo 4.20.0-2
@@ -463,8 +462,6 @@ haskell-yamlet 1.0.0.2-7
 haskell-zip-archive 0.4.3.2-182
 haskell-zlib 0.7.1.1-31
 hdf5 2.3.0-1
-hermes-agent 1.0.6-1
-hermes-agent-desktop-bin 1.0.6-1
 hicolor-icon-theme 0.18-1
 hidapi 0.15.0-1
 highway 1.4.0-1

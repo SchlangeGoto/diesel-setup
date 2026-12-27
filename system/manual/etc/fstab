@@ -10,3 +10,4 @@ UUID=53034fdb-cae5-4b7d-bf13-cd367d2b0362	/home     	btrfs     	rw,relatime,comp
 
 # /dev/nvme0n1p3
 #UUID=F656143E56140253 /mnt/windows ntfs3 defaults,nofail 0 0
+/swap/swapfile none swap defaults 0 0

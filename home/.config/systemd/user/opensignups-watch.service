@@ -1,0 +1,15 @@
+[Unit]
+Description=Watch r/OpenSignups and TorrentLeech news for TorrentLeech signups
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/opensignups-watch --once
+Environment=HOME=/home/kraftstoff
+Environment=XDG_RUNTIME_DIR=%t
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=%t/bus
+Environment=PATH=/home/kraftstoff/.local/bin:/usr/local/bin:/usr/sbin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+TimeoutStartSec=120
+Nice=10

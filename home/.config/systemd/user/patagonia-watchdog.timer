@@ -1,0 +1,11 @@
+[Unit]
+Description=Patagonia watchdog timer on diesel (every 2 minutes)
+
+[Timer]
+OnBootSec=90s
+OnUnitActiveSec=120s
+AccuracySec=15s
+Unit=patagonia-watchdog.service
+
+[Install]
+WantedBy=timers.target

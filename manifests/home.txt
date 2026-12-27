@@ -77,6 +77,7 @@ skills-lock.json
 .local/bin/agenda-todoist-close
 .local/bin/agenda-notify
 .local/bin/chromium-mcp
+.local/bin/opensignups-watch
 .local/bin/tb-sync.sh
 .local/bin/wallrename
 .local/bin/wallsort

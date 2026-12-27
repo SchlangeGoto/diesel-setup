@@ -1,0 +1,16 @@
+[Unit]
+Description=Patagonia Forge command center (local loopback on diesel)
+After=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/kraftstoff/Projects/System/patagonia
+Environment=HOME=/home/kraftstoff
+Environment=PATH=/home/kraftstoff/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/kraftstoff/Projects/System/patagonia/.venv/bin/patagonia-web serve --host 127.0.0.1 --port 7742
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
