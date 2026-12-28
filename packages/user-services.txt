@@ -1,6 +1,5 @@
 UNIT FILE                      STATE   PRESET
 patagonia-agent.service        enabled enabled
-patagonia-web.service          enabled enabled
 t3-idle-gate.service           enabled enabled
 t3-idle-probe.service          enabled enabled
 touchpad-edge-gestures.service enabled enabled
@@ -15,4 +14,4 @@ diesel-backup.timer            enabled enabled
 opensignups-watch.timer        enabled enabled
 patagonia-watchdog.timer       enabled enabled
 
-15 unit files listed.
+14 unit files listed.

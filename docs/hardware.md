@@ -1,6 +1,6 @@
 # Hardware snapshot
 
-Generated: 2026-12-27T04:04:36+01:00
+Generated: 2026-12-28T07:37:51+01:00
 
 ## System
 ```
@@ -25,10 +25,10 @@ Socket(s):                               1
 Stepping:                                0
 Microcode version:                       0xb204037
 Frequency boost:                         enabled
-CPU(s) scaling MHz:                      52%
-CPU max MHz:                             2000,0000
+CPU(s) scaling MHz:                      33%
+CPU max MHz:                             5157,8950
 CPU min MHz:                             605,2640
-BogoMIPS:                                3992,41
+BogoMIPS:                                3992,51
 Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx_vnni avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid bus_lock_detect movdiri movdir64b overflow_recov succor smca fsrm avx512_vp2intersect flush_l1d amd_lbr_pmc_freeze
 Virtualization:                          AMD-V
 L1d cache:                               576 KiB (12 instances)
@@ -154,18 +154,12 @@ Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 001 Device 002: ID 3277:0060 Shinetech USB2.0 FHD UVC WebCam
 Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-Bus 003 Device 002: ID 25a7:fa7c Areson Technology Corp 2.4G Wireless Receiver
-Bus 003 Device 003: ID 0489:e0f5 Foxconn / Hon Hai Wireless_Device
-Bus 003 Device 004: ID 25a7:fa7b Areson Technology Corp 2.4G Dual Mode Mouse
+Bus 003 Device 002: ID 0489:e0f5 Foxconn / Hon Hai Wireless_Device
 Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 005 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 006 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 007 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-Bus 007 Device 002: ID 05e3:0610 Genesys Logic, Inc. Hub
-Bus 007 Device 003: ID 3434:0109 Keychron Keychron Q1
 Bus 008 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
-Bus 008 Device 002: ID 05e3:0625 Genesys Logic, Inc. USB3.2 Hub
-Bus 008 Device 003: ID 0b95:1790 ASIX Electronics Corp. AX88179 Gigabit Ethernet
 ```
 
 ## Disks
@@ -183,8 +177,8 @@ nvme0n1
 ## Memory
 ```
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        14Gi       8,0Gi       602Mi       8,8Gi        16Gi
-Swap:           23Gi       4,9Gi        19Gi
+Mem:            30Gi       7,4Gi       2,3Gi       135Mi        21Gi        23Gi
+Swap:           23Gi          0B        23Gi
 ```
 
 ## Filesystems
@@ -192,13 +186,13 @@ Swap:           23Gi       4,9Gi        19Gi
 Filesystem     Type      Size  Used Avail Use% Mounted on
 /dev/nvme0n1p2 btrfs     1,4T  278G  1,1T  20% /
 devtmpfs       devtmpfs  4,0M     0  4,0M   0% /dev
-tmpfs          tmpfs      16G   14M   16G   1% /dev/shm
+tmpfs          tmpfs      16G  9,2M   16G   1% /dev/shm
 efivarfs       efivarfs  128K   57K   67K  46% /sys/firmware/efi/efivars
-tmpfs          tmpfs     6,1G  2,1M  6,1G   1% /run
+tmpfs          tmpfs     6,1G  1,7M  6,1G   1% /run
 none           tmpfs     1,0M     0  1,0M   0% /run/credentials/systemd-journald.service
-tmpfs          tmpfs      16G  319M   15G   3% /tmp
+tmpfs          tmpfs      16G   67M   16G   1% /tmp
 /dev/nvme0n1p2 btrfs     1,4T  278G  1,1T  20% /home
-tmpfs          tmpfs     3,1G   48M  3,0G   2% /run/user/1000
+tmpfs          tmpfs     3,1G  692K  3,1G   1% /run/user/1000
 ```
 
 ## EFI boot entries
