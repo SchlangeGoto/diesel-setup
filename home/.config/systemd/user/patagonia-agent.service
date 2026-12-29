@@ -1,6 +1,6 @@
 [Unit]
 Description=Patagonia node agent (interactive host: diesel)
-After=graphical-session.target t3-idle-gate.service
+After=graphical-session.target
 Wants=graphical-session.target
 PartOf=graphical-session.target
 
